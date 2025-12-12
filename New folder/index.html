@@ -1,0 +1,277 @@
+<!doctype html>
+<html>
+<head>
+<title>JavaScript Assignment Chapters 1–25</title>
+<script>
+
+alert("Welcome to JavaScript!");
+let userName = prompt("Enter your name:");
+alert("Your name is " + userName);
+let favColor = prompt("Enter your favorite color:");
+alert("Your favorite color is " + favColor);
+
+
+let firstName = "Waqar";
+let lastName = "Ahmed";
+alert("Full Name: " + firstName + " " + lastName);
+
+let city = "Karachi";
+alert("You live in " + city);
+
+let hobby = "Cricket";
+alert("Your hobby is " + hobby);
+
+
+let num1 = 5;
+let num2 = 7;
+alert("Sum: " + (num1 + num2));
+
+let marks = 55;
+alert(marks >= 50 ? "Pass" : "Fail");
+
+let age = 19;
+if (age > 18) alert("Age is above 18");
+
+
+let myVar = 1, user_name = 2, totalValue = 3;
+alert("3 legal variables created");
+
+alert("Illegal variables cannot be created in code; just showing example names: 1var, user-name, @age");
+
+let varNames = ["myVar", "user_name", "totalValue"];
+alert("Variables: " + varNames);
+
+
+let a = 10, b = 4;
+alert("Sum: " + (a + b) + " | Difference: " + (a - b));
+alert("Product: " + (a * b) + " | Quotient: " + (a / b) + " | Remainder: " + (a % b));
+
+let inc = 5;
+inc++;
+alert("After Increment: " + inc);
+
+
+let x = 10;
+x++;
+x--;
+alert("++ and -- result: " + x);
+
+let y = 20;
+y += 5;
+y -= 3;
+alert("+= and -= result: " + y);
+
+let z = 4;
+z *= 3;
+z /= 2;
+alert("*= and /= result: " + z);
+
+
+let result1 = (2 + 3) * 4;
+alert("Result with parentheses: " + result1);
+
+let c = 5, d = 3, e = 2;
+alert("Combined expression: " + (c + d * e - 1));
+
+let result2 = (2 + (3 * (4 - 1)));
+alert("Multiple parentheses: " + result2);
+
+
+let FN = "Waqar";
+let LN = "Ahmed";
+alert("Full Name: " + FN + " " + LN);
+
+let msg = "Welcome to " + city;
+alert(msg);
+
+let s1 = "Hello ", s2 = "JavaScript ", s3 = "World!";
+alert(s1 + s2 + s3);
+
+
+let fav = prompt("Your favorite color?");
+alert("Your favorite color is " + fav);
+
+let uAge = prompt("Your age?");
+alert("Your age is " + uAge);
+
+let fruit = prompt("Favorite fruit?");
+alert("Your favorite fruit is " + fruit);
+
+
+let n = 12;
+if (n > 10) alert("Number is greater than 10");
+
+let m = 60;
+if (m >= 50) alert("Pass");
+
+let ag = 16;
+if (ag < 18) alert("Minor");
+
+
+let p = 9, q = 5;
+alert("p > q : " + (p > q));
+
+if (p == q) alert("Numbers are equal");
+else alert("Numbers are not equal");
+
+alert("p <= q : " + (p <= q));
+
+
+let mk = 85;
+if (mk >= 90) alert("A");
+else if (mk >= 70) alert("B");
+else alert("C");
+
+let ag2 = 15;
+if (ag2 < 12) alert("Child");
+else if (ag2 < 18) alert("Teen");
+else alert("Adult");
+
+let temp = 32;
+if (temp > 35) alert("Hot");
+else if (temp > 20) alert("Warm");
+else alert("Cold");
+
+
+let num = 8;
+if (num > 0 && num % 2 == 0) alert("Positive and Even");
+
+let mm = 75;
+if (mm >= 50 && mm <= 100) alert("Valid Marks");
+
+let nn = 15;
+if (nn % 3 == 0 && nn % 5 == 0) alert("Divisible by 3 & 5");
+
+
+let age3 = 20;
+let hasID = true;
+if (age3 >= 18) {
+  if (hasID) alert("Allowed");
+} else alert("Not Allowed");
+
+let n2 = 6;
+if (n2 > 0) {
+  if (n2 % 2 == 0) alert("Positive Even");
+}
+
+let m2 = 55;
+let extraCredit = true;
+if (m2 >= 50) {
+  if (extraCredit) alert("Pass with Extra Credit");
+}
+
+
+let fruits = ["Apple","Banana","Mango","Grapes","Orange"];
+alert(fruits);
+
+let nums = [2,5,8,10];
+alert("First: " + nums[0] + " Last: " + nums[nums.length-1]);
+
+let colors = ["Red","Green","Blue"];
+alert(colors);
+
+
+fruits.push("Pineapple");
+alert(fruits);
+
+fruits.pop();
+alert(fruits);
+
+fruits.unshift("Kiwi");
+fruits.shift();
+alert(fruits);
+
+
+let arr = ["A","B","C","D"];
+arr.splice(1,0,"X");
+alert(arr);
+
+arr.splice(2,1);
+alert(arr);
+
+let sliced = arr.slice(1,3);
+alert("Slice: " + sliced);
+
+
+for (let i=1; i<=5; i++) alert(i);
+
+let arr2 = ["Dog","Cat","Cow"];
+for (let i=0;i<arr2.length;i++) alert(arr2[i]);
+
+for (let i=1;i<=10;i++) if (i%2!=0) alert(i);
+
+
+let arr3 = [5,7,-1,8];
+for (let i=0;i<arr3.length;i++) {
+  if (arr3[i] < 0) break;
+  alert(arr3[i]);
+}
+
+let flag = false;
+for (let i=0;i<arr3.length;i++) {
+  if (arr3[i] % 2 == 0) flag = true;
+}
+alert("Flag: " + flag);
+
+for (let i=0;i<arr3.length;i++) {
+  if (arr3[i] > 50) break;
+}
+alert("Loop Ended");
+
+
+for (let i=1;i<=3;i++) {
+  for (let j=1;j<=10;j++) {
+    alert(i + " x " + j + " = " + (i*j));
+  }
+}
+
+let twoD = [[1,2],[3,4],[5,6]];
+for (let i=0;i<twoD.length;i++) {
+  for (let j=0;j<twoD[i].length;j++) {
+    alert(twoD[i][j]);
+  }
+}
+
+let A1=[1,2], A2=[3,4];
+for (let i=0;i<A1.length;i++) {
+  for (let j=0;j<A2.length;j++) {
+    alert("Sum: " + (A1[i]+A2[j]));
+  }
+}
+
+
+
+let str = "javascript";
+alert(str.toUpperCase());
+alert(str.toLowerCase());
+alert(str.charAt(0).toUpperCase() + str.slice(1));
+
+let st = "HelloWorld";
+alert(st.length);
+alert(st.slice(0,3));
+alert(st.slice(-3));
+
+
+let text = "Hello JavaScript World";
+alert(text.indexOf("JavaScript"));
+alert(text.lastIndexOf("l"));
+alert(text.includes("World"));
+
+
+let t = "Pakistan";
+alert(t.charAt(2));
+alert(t.charAt(t.length-1));
+alert(t.charAt(Math.floor(t.length/2)));
+
+
+let rep = "I love JavaScript";
+alert(rep.replace("JavaScript","Coding"));
+
+alert("banana".replace(/a/g,"o"));
+
+alert("Hello World World".replace("World","JS"));
+</script>
+</head>
+<body>
+</body>
+</html>
